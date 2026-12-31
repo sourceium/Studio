@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "HaldarAI Studio",
+  "short_name": "HaldarAI",
+  "description": "Multi-Model AI Chat Workspace for Gemini, OpenAI, Claude, OpenRouter and custom gateways.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#08080e",
+  "theme_color": "#0b0b12",
+  "icons": [
+    { "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
